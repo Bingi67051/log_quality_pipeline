@@ -1,0 +1,501 @@
+{
+  "success": true,
+  "results": [
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "LineId"
+        },
+        "meta": {},
+        "id": "7220c945-f351-4aeb-ac51-0ed21bba879a",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_unique",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "LineId"
+        },
+        "meta": {},
+        "id": "7a678f55-c129-45ba-92ff-bf6c90ccb036",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "LineId",
+          "min_value": 1.0,
+          "max_value": 100000.0
+        },
+        "meta": {},
+        "id": "929b7ddd-0a54-402e-8f22-89fa164f88ac",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "Date"
+        },
+        "meta": {},
+        "id": "81ca4706-bba9-4bcd-bf84-b81792dc5657",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_match_regex",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "Date",
+          "regex": "\\d{4}-\\d{2}-\\d{2}"
+        },
+        "meta": {},
+        "id": "131caff5-3f82-463d-bec3-57e94bde4114",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "Time"
+        },
+        "meta": {},
+        "id": "4fb959d7-4a9e-42ef-bacd-a73309854c65",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "Component"
+        },
+        "meta": {},
+        "id": "5dace9e9-17ff-4c1f-89ef-d4cc423561fc",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_in_set",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "Component",
+          "value_set": [
+            "CSI",
+            "CBS"
+          ]
+        },
+        "meta": {},
+        "id": "63e6c58f-41bf-4aea-8f8a-e44ad0e4d7a3",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "Content"
+        },
+        "meta": {},
+        "id": "bea543e0-e3e4-4733-8398-ffc3fd0cef3e",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "EventId"
+        },
+        "meta": {},
+        "id": "abd65911-15a5-4de1-9cea-c540214b2b29",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_match_regex",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "EventId",
+          "regex": "E\\d+"
+        },
+        "meta": {},
+        "id": "e62eaf8c-85fd-4f2b-a001-f380b71cf288",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_in_set",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "Level",
+          "value_set": [
+            "Info",
+            "Warning",
+            "Error",
+            "Critical"
+          ]
+        },
+        "meta": {},
+        "id": "e3d12a21-fa6e-4391-a6ec-5c6b2cef2a4d",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_in_set",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "event_class",
+          "value_set": [
+            "SESSION",
+            "INFO",
+            "PACKAGE",
+            "REBOOT",
+            "INIT",
+            "FAILURE",
+            "WARNING"
+          ]
+        },
+        "meta": {},
+        "id": "7c878a8a-ea28-48a0-8d77-2f0145288c1e",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "param_count",
+          "min_value": 0.0,
+          "max_value": 20.0
+        },
+        "meta": {},
+        "id": "ea31ca9d-d5fe-44c5-837c-4f5d2480b91d",
+        "severity": "critical"
+      },
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    },
+    {
+      "success": true,
+      "expectation_config": {
+        "type": "expect_column_mean_to_be_between",
+        "kwargs": {
+          "batch_id": "log_datasource-parsed_logs",
+          "column": "has_failure",
+          "min_value": 0.0,
+          "max_value": 0.5
+        },
+        "meta": {},
+        "id": "66055a8c-bf49-4508-8172-57fca9bb3796",
+        "severity": "critical"
+      },
+      "result": {
+        "observed_value": 0.125
+      },
+      "meta": {},
+      "exception_info": {
+        "raised_exception": false,
+        "exception_traceback": null,
+        "exception_message": null
+      }
+    }
+  ],
+  "suite_name": "log_quality_suite",
+  "suite_parameters": {},
+  "statistics": {
+    "evaluated_expectations": 15,
+    "successful_expectations": 15,
+    "unsuccessful_expectations": 0,
+    "success_percent": 100.0
+  },
+  "meta": {
+    "great_expectations_version": "1.15.1",
+    "batch_spec": {
+      "batch_data": "PandasDataFrame"
+    },
+    "batch_markers": {
+      "ge_load_time": "20260401T174243.617817Z",
+      "pandas_data_fingerprint": "3d4a27573055f752b76d3ff22219cc9f"
+    },
+    "active_batch_definition": {
+      "datasource_name": "log_datasource",
+      "data_connector_name": "fluent",
+      "data_asset_name": "parsed_logs",
+      "batch_identifiers": {
+        "dataframe": "<DATAFRAME>"
+      }
+    },
+    "validation_id": "99eae929-26fb-4c84-b730-dc54d043777b",
+    "checkpoint_id": null,
+    "run_id": {
+      "run_name": null,
+      "run_time": "2026-04-01T13:42:43.954041-04:00"
+    },
+    "validation_time": "2026-04-01T17:42:43.954041+00:00",
+    "batch_parameters": {
+      "dataframe": "<DATAFRAME>"
+    }
+  },
+  "id": null
+}

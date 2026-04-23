@@ -1,0 +1,705 @@
+{
+  "suite_name": "log_suite",
+  "total_expectations": 36,
+  "total_passed": 35,
+  "total_failed": 1,
+  "results": [
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "LineId"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "LineId",
+        "min_value": 1.0,
+        "max_value": 2000.0
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_mean_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "LineId",
+        "min_value": 900.0,
+        "max_value": 1100.0
+      },
+      "success": true,
+      "result": {
+        "observed_value": 1000.5
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_unique",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "LineId"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Date"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_match_regex",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Date",
+        "regex": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Time"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_match_regex",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Time",
+        "regex": "^\\d{2}:\\d{2}:\\d{2}$"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Level"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Level",
+        "value_set": [
+          "Info",
+          "Warning",
+          "Error",
+          "Debug",
+          "Critical",
+          "Verbose"
+        ]
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Component"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "Content"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "EventId"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_match_regex",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "EventId",
+        "regex": "^E\\d+$"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_proportion_of_unique_values_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "EventId",
+        "min_value": 0.001,
+        "max_value": 1.0
+      },
+      "success": true,
+      "result": {
+        "observed_value": 0.025
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "EventTemplate"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "timestamp"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_match_regex",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "timestamp",
+        "regex": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}$"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "param_count"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "param_count",
+        "min_value": 0.0,
+        "max_value": 13.0
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_mean_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "param_count",
+        "min_value": 1.0,
+        "max_value": 2.5
+      },
+      "success": true,
+      "result": {
+        "observed_value": 1.783
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_failure"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_failure",
+        "value_set": [
+          true,
+          false
+        ]
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_mean_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_failure",
+        "min_value": 0.08,
+        "max_value": 0.18
+      },
+      "success": true,
+      "result": {
+        "observed_value": 0.125
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_warning"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_warning",
+        "value_set": [
+          true,
+          false
+        ]
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_mean_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_warning",
+        "min_value": 0.09,
+        "max_value": 0.2
+      },
+      "success": true,
+      "result": {
+        "observed_value": 0.141
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_hresult"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_hresult",
+        "value_set": [
+          true,
+          false
+        ]
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_mean_to_be_between",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "has_hresult",
+        "min_value": 0.18,
+        "max_value": 0.3
+      },
+      "success": true,
+      "result": {
+        "observed_value": 0.237
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "event_class"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "event_class",
+        "value_set": [
+          "INIT",
+          "FAILURE",
+          "WARNING",
+          "INFO",
+          "ERROR",
+          "SUCCESS",
+          "UNKNOWN"
+        ]
+      },
+      "success": false,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 1171,
+        "unexpected_percent": 58.550000000000004,
+        "partial_unexpected_list": [
+          "REBOOT",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "SESSION",
+          "PACKAGE",
+          "SESSION",
+          "PACKAGE",
+          "SESSION"
+        ],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 58.550000000000004,
+        "unexpected_percent_nonmissing": 58.550000000000004,
+        "partial_unexpected_counts": [
+          {
+            "value": "SESSION",
+            "count": 17
+          },
+          {
+            "value": "PACKAGE",
+            "count": 2
+          },
+          {
+            "value": "REBOOT",
+            "count": 1
+          }
+        ],
+        "partial_unexpected_index_list": [
+          14,
+          23,
+          24,
+          129,
+          131,
+          132,
+          237,
+          342,
+          344,
+          346,
+          348,
+          350,
+          352,
+          354,
+          356,
+          357,
+          358,
+          359,
+          360,
+          361
+        ]
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_null",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "session_id"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_match_regex",
+      "kwargs": {
+        "batch_id": "pandas_source-log_asset",
+        "column": "hresult",
+        "regex": "^$|^0x[0-9A-Fa-f]+$"
+      },
+      "success": true,
+      "result": {
+        "element_count": 2000,
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "partial_unexpected_list": [],
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unexpected_percent_total": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": []
+      }
+    },
+    {
+      "expectation_type": "custom_has_hresult_implies_hresult_nonempty",
+      "kwargs": {
+        "column": "hresult",
+        "condition": "has_hresult == True implies hresult != ''"
+      },
+      "success": true,
+      "result": {
+        "unexpected_count": 0,
+        "evaluated_count": 474,
+        "unexpected_percent": 0.0
+      }
+    },
+    {
+      "expectation_type": "custom_has_failure_implies_event_class_FAILURE",
+      "kwargs": {
+        "column": "event_class",
+        "condition": "has_failure == True implies event_class == 'FAILURE'"
+      },
+      "success": true,
+      "result": {
+        "unexpected_count": 0,
+        "evaluated_count": 250,
+        "unexpected_percent": 0.0
+      }
+    }
+  ]
+}

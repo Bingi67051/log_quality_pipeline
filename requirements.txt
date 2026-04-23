@@ -1,0 +1,6 @@
+pandas
+great-expectations
+anthropic
+faker
+matplotlib
+python-dotenv
